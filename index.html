@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - ชื่อของคุณ</title>
+    <style>
+        /* CSS สำหรับตกแต่งหน้าตา */
+        :root {
+            --primary-color: #2c3e50; /* สีหลัก (น้ำเงินเข้ม) */
+            --secondary-color: #34495e;
+            --accent-color: #3498db; /* สีเน้น (ฟ้า) */
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        /* กล่องหลักของ Resume */
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ส่วนหัว (ชื่อและตำแหน่ง) */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+
+        header .job-title {
+            font-size: 1.2em;
+            font-weight: 300;
+            color: #ecf0f1;
+        }
+
+        /* ส่วนเนื้อหาหลัก */
+        .resume-body {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        /* คอลัมน์ซ้าย (ข้อมูลติดต่อ, ทักษะ, การศึกษา) */
+        .sidebar {
+            flex: 1;
+            min-width: 250px;
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-right: 1px solid #eee;
+        }
+
+        /* คอลัมน์ขวา (ประสบการณ์, โปรเจกต์) */
+        .main-content {
+            flex: 2;
+            min-width: 400px;
+            padding: 30px;
+        }
+
+        /* หัวข้อในแต่ละส่วน */
+        h2 {
+            font-size: 1.3em;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            margin-top: 10px;
+        }
+
+        /* ข้อมูลติดต่อ */
+        .contact-info ul {
+            list-style: none;
+        }
+
+        .contact-info li {
+            margin-bottom: 10px;
+            font-size: 0.95em;
+        }
+
+        .contact-info span {
+            font-weight: bold;
+            color: var(--secondary-color);
+            display: block;
+        }
+
+        /* ทักษะ */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .skills-list li {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+        }
+
+        /* ประสบการณ์การทำงาน & การศึกษา */
+        .timeline-item {
+            margin-bottom: 25px;
+        }
+
+        .timeline-item h3 {
+            font-size: 1.1em;
+            color: var(--secondary-color);
+        }
+
+        .timeline-item .date {
+            font-size: 0.85em;
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        /* ปรับให้รองรับหน้าจอมือถือ */
+        @media (max-width: 768px) {
+            .resume-body {
+                flex-direction: column;
+            }
+            .sidebar {
+                border-right: none;
+                border-bottom: 1px solid #eee;
+            }
+            .main-content {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <!-- ส่วนหัว (Header) -->
+        <header>
+            <h1>สมชาย รักการโค้ด</h1>
+            <p class="job-title">Front-end Web Developer</p>
+        </header>
+
+        <div class="resume-body">
+            <!-- คอลัมน์ซ้าย (Sidebar) -->
+            <div class="sidebar">
+                <section class="contact-info">
+                    <h2>ข้อมูลติดต่อ</h2>
+                    <ul>
+                        <li><span>อีเมล</span> somchai.dev@email.com</li>
+                        <li><span>เบอร์โทรศัพท์</span> 081-234-5678</li>
+                        <li><span>ที่อยู่</span> กรุงเทพมหานคร, ประเทศไทย</li>
+                        <li><span>GitHub</span> github.com/somchai-dev</li>
+                    </ul>
+                </section>
+
+                <section class="education" style="margin-top: 30px;">
+                    <h2>การศึกษา</h2>
+                    <div class="timeline-item">
+                        <h3>ปริญญาตรี วิทยาการคอมพิวเตอร์</h3>
+                        <p class="date">พ.ศ. 2561 - 2565</p>
+                        <p>มหาวิทยาลัยตัวอย่าง, เกรดเฉลี่ย 3.80</p>
+                    </div>
+                </section>
+
+                <section class="skills" style="margin-top: 30px;">
+                    <h2>ทักษะความสามารถ</h2>
+                    <ul class="skills-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Git & GitHub</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- คอลัมน์ขวา (Main Content) -->
+            <div class="main-content">
+                <section class="profile">
+                    <h2>ประวัติโดยย่อ (Profile)</h2>
+                    <p>นักพัฒนาเว็บไซต์ส่วนหน้า (Front-end Developer) ที่หลงใหลในการสร้างประสบการณ์ผู้ใช้ (UX/UI) ที่ดีเยี่ยม มีประสบการณ์ในการพัฒนาเว็บไซต์ที่รองรับทุกอุปกรณ์ และชอบเรียนรู้เทคโนโลยีใหม่ๆ อยู่เสมอ</p>
+                </section>
+
+                <section class="experience" style="margin-top: 30px;">
+                    <h2>ประสบการณ์ทำงาน</h2>
+                    
+                    <div class="timeline-item">
+                        <h3>Junior Web Developer - บริษัท เทคจำกัด</h3>
+                        <p class="date">มกราคม 2566 - ปัจจุบัน</p>
+                        <ul>
+                            <li>พัฒนาและดูแลเว็บไซต์ของบริษัทด้วย React และ Tailwind CSS</li>
+                            <li>ทำงานร่วมกับทีม UI/UX เพื่อเปลี่ยนดีไซน์ให้เป็นหน้าเว็บที่ใช้งานได้จริง</li>
+                            <li>ปรับปรุงความเร็วในการโหลดหน้าเว็บ (Performance Optimization) ขึ้น 30%</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>นักศึกษาฝึกงาน (Web Developer) - บริษัท ไอที โซลูชั่น</h3>
+                        <p class="date">มิถุนายน 2565 - ตุลาคม 2565</p>
+                        <ul>
+                            <li>สร้างหน้า Landing Page สำหรับโปรโมทแคมเปญต่างๆ ด้วย HTML, CSS, JavaScript</li>
+                            <li>เรียนรู้ระบบ Version Control (Git) ในการทำงานเป็นทีม</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
